@@ -1,15 +1,16 @@
 {
-  "updated_at": "November 28, 2026 05:07 AM PHT",
+  "updated_at": "November 29, 2026 03:55 AM PHT",
   "source": "GasWatch PH and Brent Crude market proxies",
   "forex": {
-    "current": 63.68,
+    "current": 63.69,
     "rates": [
       63.9,
       63.36,
       63.66,
       63.51,
-      63.68,
-      63.68
+      63.61,
+      63.69,
+      63.69
     ],
     "trend_dates": [
       "Nov 23",
@@ -17,23 +18,25 @@
       "Nov 25",
       "Nov 26",
       "Nov 27",
-      "Nov 28"
+      "Nov 28",
+      "Nov 29"
     ]
   },
   "fuels": {
     "diesel": {
       "name": "Diesel",
       "current_pump_price": 84.01,
-      "est_weekly_impact": -5.69,
-      "projected_pump_price": 78.32,
+      "est_weekly_impact": -5.65,
+      "projected_pump_price": 78.36,
       "status": "ROLLBACK",
       "trend": [
         84.01,
         83.55,
         83.85,
         83.71,
-        83.39,
-        83.39
+        84.01,
+        84.1,
+        84.1
       ],
       "dates": [
         "Nov 23",
@@ -41,22 +44,24 @@
         "Nov 25",
         "Nov 26",
         "Nov 27",
-        "Nov 28"
+        "Nov 28",
+        "Nov 29"
       ]
     },
     "gasoline": {
       "name": "Gasoline",
       "current_pump_price": 68.9,
-      "est_weekly_impact": -0.27,
-      "projected_pump_price": 68.63,
-      "status": "ROLLBACK",
+      "est_weekly_impact": -0.0,
+      "projected_pump_price": 68.9,
+      "status": "NO CHANGE",
       "trend": [
         68.9,
         69.33,
         70.57,
         70.5,
-        69.3,
-        69.3
+        70.83,
+        70.87,
+        70.87
       ],
       "dates": [
         "Nov 23",
@@ -64,22 +69,24 @@
         "Nov 25",
         "Nov 26",
         "Nov 27",
-        "Nov 28"
+        "Nov 28",
+        "Nov 29"
       ]
     },
     "kerosene": {
       "name": "Kerosene",
       "current_pump_price": 112.7,
-      "est_weekly_impact": -5.23,
-      "projected_pump_price": 107.47,
+      "est_weekly_impact": -5.2,
+      "projected_pump_price": 107.5,
       "status": "ROLLBACK",
       "trend": [
         112.7,
         112.28,
         112.55,
         112.42,
-        112.13,
-        112.13
+        112.7,
+        112.78,
+        112.78
       ],
       "dates": [
         "Nov 23",
@@ -87,7 +94,8 @@
         "Nov 25",
         "Nov 26",
         "Nov 27",
-        "Nov 28"
+        "Nov 28",
+        "Nov 29"
       ]
     }
   }
