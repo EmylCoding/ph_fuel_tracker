@@ -1,15 +1,16 @@
 {
-  "updated_at": "December 05, 2026 04:42 AM PHT",
+  "updated_at": "December 06, 2026 04:21 AM PHT",
   "source": "GasWatch PH and Brent Crude market proxies",
   "forex": {
-    "current": 63.94,
+    "current": 64.05,
     "rates": [
       63.56,
       63.63,
       63.86,
       63.88,
-      63.94,
-      63.94
+      64.08,
+      64.05,
+      64.05
     ],
     "trend_dates": [
       "Nov 30",
@@ -17,23 +18,25 @@
       "Dec 02",
       "Dec 03",
       "Dec 04",
-      "Dec 05"
+      "Dec 05",
+      "Dec 06"
     ]
   },
   "fuels": {
     "diesel": {
       "name": "Diesel",
       "current_pump_price": 84.01,
-      "est_weekly_impact": -0.9,
-      "projected_pump_price": 83.11,
+      "est_weekly_impact": -1.2,
+      "projected_pump_price": 82.81,
       "status": "ROLLBACK",
       "trend": [
         84.01,
         86.02,
         86.4,
         83.35,
-        81.16,
-        81.16
+        81.24,
+        81.21,
+        81.21
       ],
       "dates": [
         "Nov 30",
@@ -41,22 +44,24 @@
         "Dec 02",
         "Dec 03",
         "Dec 04",
-        "Dec 05"
+        "Dec 05",
+        "Dec 06"
       ]
     },
     "gasoline": {
       "name": "Gasoline",
       "current_pump_price": 68.9,
-      "est_weekly_impact": 0.82,
-      "projected_pump_price": 69.72,
+      "est_weekly_impact": 0.77,
+      "projected_pump_price": 69.67,
       "status": "HIKE",
       "trend": [
         68.9,
         68.64,
         68.94,
         68.14,
-        67.67,
-        67.67
+        67.79,
+        67.77,
+        67.77
       ],
       "dates": [
         "Nov 30",
@@ -64,22 +69,24 @@
         "Dec 02",
         "Dec 03",
         "Dec 04",
-        "Dec 05"
+        "Dec 05",
+        "Dec 06"
       ]
     },
     "kerosene": {
       "name": "Kerosene",
       "current_pump_price": 112.7,
-      "est_weekly_impact": -0.83,
-      "projected_pump_price": 111.87,
+      "est_weekly_impact": -1.1,
+      "projected_pump_price": 111.6,
       "status": "ROLLBACK",
       "trend": [
         112.7,
         114.55,
         114.9,
         112.1,
-        110.07,
-        110.07
+        110.15,
+        110.12,
+        110.12
       ],
       "dates": [
         "Nov 30",
@@ -87,7 +94,8 @@
         "Dec 02",
         "Dec 03",
         "Dec 04",
-        "Dec 05"
+        "Dec 05",
+        "Dec 06"
       ]
     }
   }
