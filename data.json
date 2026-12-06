@@ -1,25 +1,25 @@
 {
-  "updated_at": "December 06, 2026 04:21 AM PHT",
+  "updated_at": "December 07, 2026 04:23 AM PHT",
   "source": "GasWatch PH and Brent Crude market proxies",
   "forex": {
-    "current": 64.05,
+    "current": 63.94,
     "rates": [
-      63.56,
       63.63,
       63.86,
       63.88,
       64.08,
-      64.05,
-      64.05
+      64.08,
+      63.94,
+      63.94
     ],
     "trend_dates": [
-      "Nov 30",
       "Dec 01",
       "Dec 02",
       "Dec 03",
       "Dec 04",
       "Dec 05",
-      "Dec 06"
+      "Dec 06",
+      "Dec 07"
     ]
   },
   "fuels": {
@@ -31,46 +31,46 @@
       "status": "ROLLBACK",
       "trend": [
         84.01,
-        86.02,
-        86.4,
-        83.35,
-        81.24,
-        81.21,
-        81.21
+        84.39,
+        81.34,
+        79.23,
+        79.23,
+        79.09,
+        79.09
       ],
       "dates": [
-        "Nov 30",
         "Dec 01",
         "Dec 02",
         "Dec 03",
         "Dec 04",
         "Dec 05",
-        "Dec 06"
+        "Dec 06",
+        "Dec 07"
       ]
     },
     "gasoline": {
       "name": "Gasoline",
       "current_pump_price": 68.9,
-      "est_weekly_impact": 0.77,
-      "projected_pump_price": 69.67,
+      "est_weekly_impact": 0.76,
+      "projected_pump_price": 69.66,
       "status": "HIKE",
       "trend": [
         68.9,
-        68.64,
-        68.94,
-        68.14,
-        67.79,
-        67.77,
-        67.77
+        69.2,
+        68.4,
+        68.05,
+        68.05,
+        67.98,
+        67.98
       ],
       "dates": [
-        "Nov 30",
         "Dec 01",
         "Dec 02",
         "Dec 03",
         "Dec 04",
         "Dec 05",
-        "Dec 06"
+        "Dec 06",
+        "Dec 07"
       ]
     },
     "kerosene": {
@@ -81,21 +81,21 @@
       "status": "ROLLBACK",
       "trend": [
         112.7,
-        114.55,
-        114.9,
-        112.1,
-        110.15,
-        110.12,
-        110.12
+        113.05,
+        110.24,
+        108.3,
+        108.3,
+        108.18,
+        108.18
       ],
       "dates": [
-        "Nov 30",
         "Dec 01",
         "Dec 02",
         "Dec 03",
         "Dec 04",
         "Dec 05",
-        "Dec 06"
+        "Dec 06",
+        "Dec 07"
       ]
     }
   }
