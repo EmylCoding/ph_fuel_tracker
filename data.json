@@ -1,85 +1,93 @@
 {
-  "updated_at": "December 18, 2026 01:53 AM PHT",
+  "updated_at": "December 19, 2026 01:39 AM PHT",
   "source": "GasWatch PH and Brent Crude market proxies",
   "forex": {
-    "current": 64.07,
+    "current": 64.05,
     "rates": [
       64.01,
       64.01,
       63.78,
-      64.07,
-      64.07
+      64.06,
+      64.05,
+      64.05
     ],
     "trend_dates": [
       "Dec 14",
       "Dec 15",
       "Dec 16",
       "Dec 17",
-      "Dec 18"
+      "Dec 18",
+      "Dec 19"
     ]
   },
   "fuels": {
     "diesel": {
       "name": "Diesel",
       "current_pump_price": 84.01,
-      "est_weekly_impact": -3.2,
-      "projected_pump_price": 80.81,
+      "est_weekly_impact": -2.69,
+      "projected_pump_price": 81.32,
       "status": "ROLLBACK",
       "trend": [
         84.01,
         83.59,
         85.29,
-        87.41,
-        87.41
+        87.36,
+        87.44,
+        87.44
       ],
       "dates": [
         "Dec 14",
         "Dec 15",
         "Dec 16",
         "Dec 17",
-        "Dec 18"
+        "Dec 18",
+        "Dec 19"
       ]
     },
     "gasoline": {
       "name": "Gasoline",
       "current_pump_price": 68.9,
-      "est_weekly_impact": -1.83,
-      "projected_pump_price": 67.07,
+      "est_weekly_impact": -1.48,
+      "projected_pump_price": 67.42,
       "status": "ROLLBACK",
       "trend": [
         68.9,
         68.35,
         69.27,
-        69.72,
-        69.72
+        70.59,
+        69.99,
+        69.99
       ],
       "dates": [
         "Dec 14",
         "Dec 15",
         "Dec 16",
         "Dec 17",
-        "Dec 18"
+        "Dec 18",
+        "Dec 19"
       ]
     },
     "kerosene": {
       "name": "Kerosene",
       "current_pump_price": 112.7,
-      "est_weekly_impact": -2.94,
-      "projected_pump_price": 109.76,
+      "est_weekly_impact": -2.47,
+      "projected_pump_price": 110.23,
       "status": "ROLLBACK",
       "trend": [
         112.7,
         112.31,
         113.87,
-        115.83,
-        115.83
+        115.78,
+        115.86,
+        115.86
       ],
       "dates": [
         "Dec 14",
         "Dec 15",
         "Dec 16",
         "Dec 17",
-        "Dec 18"
+        "Dec 18",
+        "Dec 19"
       ]
     }
   }
