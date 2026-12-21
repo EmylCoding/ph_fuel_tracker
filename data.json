@@ -1,101 +1,101 @@
 {
-  "updated_at": "December 21, 2026 01:13 AM PHT",
+  "updated_at": "December 22, 2026 05:00 AM PHT",
   "source": "GasWatch PH and Brent Crude market proxies",
   "forex": {
-    "current": 64.1,
+    "current": 64.08,
     "rates": [
-      64.01,
       63.78,
       64.06,
       63.97,
       63.97,
-      64.1,
-      64.1
+      63.97,
+      64.08,
+      64.08
     ],
     "trend_dates": [
-      "Dec 15",
       "Dec 16",
       "Dec 17",
       "Dec 18",
       "Dec 19",
       "Dec 20",
-      "Dec 21"
+      "Dec 21",
+      "Dec 22"
     ]
   },
   "fuels": {
     "diesel": {
       "name": "Diesel",
       "current_pump_price": 84.01,
-      "est_weekly_impact": -2.55,
-      "projected_pump_price": 81.46,
-      "status": "ROLLBACK",
+      "est_weekly_impact": 2.43,
+      "projected_pump_price": 86.44,
+      "status": "HIKE",
       "trend": [
         84.01,
-        85.71,
-        87.78,
-        87.54,
-        87.54,
-        87.66,
-        87.66
+        86.08,
+        85.78,
+        85.78,
+        85.78,
+        86.56,
+        86.56
       ],
       "dates": [
-        "Dec 15",
         "Dec 16",
         "Dec 17",
         "Dec 18",
         "Dec 19",
         "Dec 20",
-        "Dec 21"
+        "Dec 21",
+        "Dec 22"
       ]
     },
     "gasoline": {
       "name": "Gasoline",
       "current_pump_price": 68.9,
-      "est_weekly_impact": -1.43,
-      "projected_pump_price": 67.47,
-      "status": "ROLLBACK",
+      "est_weekly_impact": 1.25,
+      "projected_pump_price": 70.15,
+      "status": "HIKE",
       "trend": [
         68.9,
-        69.82,
-        71.14,
-        70.47,
-        70.47,
-        70.52,
-        70.52
+        70.22,
+        70.3,
+        70.3,
+        70.3,
+        69.88,
+        69.88
       ],
       "dates": [
-        "Dec 15",
         "Dec 16",
         "Dec 17",
         "Dec 18",
         "Dec 19",
         "Dec 20",
-        "Dec 21"
+        "Dec 21",
+        "Dec 22"
       ]
     },
     "kerosene": {
       "name": "Kerosene",
       "current_pump_price": 112.7,
-      "est_weekly_impact": -2.35,
-      "projected_pump_price": 110.35,
-      "status": "ROLLBACK",
+      "est_weekly_impact": 2.24,
+      "projected_pump_price": 114.94,
+      "status": "HIKE",
       "trend": [
         112.7,
-        114.26,
-        116.17,
-        115.95,
-        115.95,
-        116.05,
-        116.05
+        114.61,
+        114.33,
+        114.33,
+        114.33,
+        115.05,
+        115.05
       ],
       "dates": [
-        "Dec 15",
         "Dec 16",
         "Dec 17",
         "Dec 18",
         "Dec 19",
         "Dec 20",
-        "Dec 21"
+        "Dec 21",
+        "Dec 22"
       ]
     }
   }
