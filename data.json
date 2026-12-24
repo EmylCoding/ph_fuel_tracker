@@ -1,101 +1,85 @@
 {
-  "updated_at": "December 24, 2026 02:56 AM PHT",
+  "updated_at": "December 25, 2026 02:40 AM PHT",
   "source": "GasWatch PH and Brent Crude market proxies",
   "forex": {
     "current": 64.04,
     "rates": [
-      63.97,
-      63.97,
-      63.97,
       63.88,
       64.19,
+      64.13,
       64.04,
       64.04
     ],
     "trend_dates": [
-      "Dec 18",
-      "Dec 19",
-      "Dec 20",
       "Dec 21",
       "Dec 22",
       "Dec 23",
-      "Dec 24"
+      "Dec 24",
+      "Dec 25"
     ]
   },
   "fuels": {
     "diesel": {
       "name": "Diesel",
       "current_pump_price": 84.01,
-      "est_weekly_impact": 2.44,
-      "projected_pump_price": 86.45,
+      "est_weekly_impact": 1.89,
+      "projected_pump_price": 85.9,
       "status": "HIKE",
       "trend": [
         84.01,
-        84.01,
-        84.01,
-        83.79,
-        85.81,
-        83.5,
-        83.5
+        86.03,
+        83.57,
+        81.5,
+        81.5
       ],
       "dates": [
-        "Dec 18",
-        "Dec 19",
-        "Dec 20",
         "Dec 21",
         "Dec 22",
         "Dec 23",
-        "Dec 24"
+        "Dec 24",
+        "Dec 25"
       ]
     },
     "gasoline": {
       "name": "Gasoline",
       "current_pump_price": 68.9,
-      "est_weekly_impact": 1.89,
-      "projected_pump_price": 70.79,
+      "est_weekly_impact": 1.84,
+      "projected_pump_price": 70.74,
       "status": "HIKE",
       "trend": [
         68.9,
-        68.9,
-        68.9,
-        69.05,
-        70.34,
-        68.39,
-        68.39
+        70.18,
+        69.04,
+        68.15,
+        68.15
       ],
       "dates": [
-        "Dec 18",
-        "Dec 19",
-        "Dec 20",
         "Dec 21",
         "Dec 22",
         "Dec 23",
-        "Dec 24"
+        "Dec 24",
+        "Dec 25"
       ]
     },
     "kerosene": {
       "name": "Kerosene",
       "current_pump_price": 112.7,
-      "est_weekly_impact": 2.24,
-      "projected_pump_price": 114.94,
+      "est_weekly_impact": 1.74,
+      "projected_pump_price": 114.44,
       "status": "HIKE",
       "trend": [
         112.7,
-        112.7,
-        112.7,
-        112.49,
-        114.36,
-        112.23,
-        112.23
+        114.56,
+        112.3,
+        110.4,
+        110.4
       ],
       "dates": [
-        "Dec 18",
-        "Dec 19",
-        "Dec 20",
         "Dec 21",
         "Dec 22",
         "Dec 23",
-        "Dec 24"
+        "Dec 24",
+        "Dec 25"
       ]
     }
   }
