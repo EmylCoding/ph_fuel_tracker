@@ -1,85 +1,93 @@
 {
-  "updated_at": "December 25, 2026 02:40 AM PHT",
+  "updated_at": "December 26, 2026 02:39 AM PHT",
   "source": "GasWatch PH and Brent Crude market proxies",
   "forex": {
-    "current": 64.04,
+    "current": 64.06,
     "rates": [
       63.88,
       64.19,
       64.13,
-      64.04,
-      64.04
+      63.99,
+      64.06,
+      64.06
     ],
     "trend_dates": [
       "Dec 21",
       "Dec 22",
       "Dec 23",
       "Dec 24",
-      "Dec 25"
+      "Dec 25",
+      "Dec 26"
     ]
   },
   "fuels": {
     "diesel": {
       "name": "Diesel",
       "current_pump_price": 84.01,
-      "est_weekly_impact": 1.89,
-      "projected_pump_price": 85.9,
+      "est_weekly_impact": 1.53,
+      "projected_pump_price": 85.54,
       "status": "HIKE",
       "trend": [
         84.01,
         86.03,
         83.57,
-        81.5,
-        81.5
+        81.2,
+        81.26,
+        81.26
       ],
       "dates": [
         "Dec 21",
         "Dec 22",
         "Dec 23",
         "Dec 24",
-        "Dec 25"
+        "Dec 25",
+        "Dec 26"
       ]
     },
     "gasoline": {
       "name": "Gasoline",
       "current_pump_price": 68.9,
-      "est_weekly_impact": 1.84,
-      "projected_pump_price": 70.74,
+      "est_weekly_impact": 1.92,
+      "projected_pump_price": 70.82,
       "status": "HIKE",
       "trend": [
         68.9,
         70.18,
         69.04,
-        68.15,
-        68.15
+        69.02,
+        69.06,
+        69.06
       ],
       "dates": [
         "Dec 21",
         "Dec 22",
         "Dec 23",
         "Dec 24",
-        "Dec 25"
+        "Dec 25",
+        "Dec 26"
       ]
     },
     "kerosene": {
       "name": "Kerosene",
       "current_pump_price": 112.7,
-      "est_weekly_impact": 1.74,
-      "projected_pump_price": 114.44,
+      "est_weekly_impact": 1.41,
+      "projected_pump_price": 114.11,
       "status": "HIKE",
       "trend": [
         112.7,
         114.56,
         112.3,
-        110.4,
-        110.4
+        110.11,
+        110.17,
+        110.17
       ],
       "dates": [
         "Dec 21",
         "Dec 22",
         "Dec 23",
         "Dec 24",
-        "Dec 25"
+        "Dec 25",
+        "Dec 26"
       ]
     }
   }
