@@ -1,101 +1,77 @@
 {
-  "updated_at": "December 30, 2026 03:52 AM PHT",
+  "updated_at": "December 31, 2026 07:40 AM PHT",
   "source": "GasWatch PH and Brent Crude market proxies",
   "forex": {
-    "current": 64.12,
+    "current": 64.19,
     "rates": [
-      63.99,
-      63.99,
-      63.99,
-      63.99,
       63.94,
-      64.12,
-      64.12
+      64.31,
+      64.19,
+      64.19
     ],
     "trend_dates": [
-      "Dec 24",
-      "Dec 25",
-      "Dec 26",
-      "Dec 27",
       "Dec 28",
       "Dec 29",
-      "Dec 30"
+      "Dec 30",
+      "Dec 31"
     ]
   },
   "fuels": {
     "diesel": {
       "name": "Diesel",
       "current_pump_price": 84.01,
-      "est_weekly_impact": -3.19,
-      "projected_pump_price": 80.82,
+      "est_weekly_impact": -3.66,
+      "projected_pump_price": 80.35,
       "status": "ROLLBACK",
       "trend": [
         84.01,
-        84.01,
-        84.01,
-        84.01,
-        83.82,
-        83.06,
-        83.06
+        83.03,
+        82.12,
+        82.12
       ],
       "dates": [
-        "Dec 24",
-        "Dec 25",
-        "Dec 26",
-        "Dec 27",
         "Dec 28",
         "Dec 29",
-        "Dec 30"
+        "Dec 30",
+        "Dec 31"
       ]
     },
     "gasoline": {
       "name": "Gasoline",
       "current_pump_price": 68.9,
-      "est_weekly_impact": -0.64,
-      "projected_pump_price": 68.26,
+      "est_weekly_impact": -0.7,
+      "projected_pump_price": 68.2,
       "status": "ROLLBACK",
       "trend": [
         68.9,
-        68.9,
-        68.9,
-        68.9,
-        68.66,
-        67.71,
-        67.71
+        68.81,
+        67.41,
+        67.41
       ],
       "dates": [
-        "Dec 24",
-        "Dec 25",
-        "Dec 26",
-        "Dec 27",
         "Dec 28",
         "Dec 29",
-        "Dec 30"
+        "Dec 30",
+        "Dec 31"
       ]
     },
     "kerosene": {
       "name": "Kerosene",
       "current_pump_price": 112.7,
-      "est_weekly_impact": -2.93,
-      "projected_pump_price": 109.77,
+      "est_weekly_impact": -3.37,
+      "projected_pump_price": 109.33,
       "status": "ROLLBACK",
       "trend": [
         112.7,
-        112.7,
-        112.7,
-        112.7,
-        112.53,
-        111.83,
-        111.83
+        111.8,
+        110.96,
+        110.96
       ],
       "dates": [
-        "Dec 24",
-        "Dec 25",
-        "Dec 26",
-        "Dec 27",
         "Dec 28",
         "Dec 29",
-        "Dec 30"
+        "Dec 30",
+        "Dec 31"
       ]
     }
   }
