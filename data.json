@@ -1,77 +1,85 @@
 {
-  "updated_at": "December 31, 2026 07:40 AM PHT",
+  "updated_at": "January 01, 2027 03:46 AM PHT",
   "source": "GasWatch PH and Brent Crude market proxies",
   "forex": {
-    "current": 64.19,
+    "current": 64.18,
     "rates": [
       63.94,
       64.31,
-      64.19,
-      64.19
+      64.15,
+      64.18,
+      64.18
     ],
     "trend_dates": [
       "Dec 28",
       "Dec 29",
       "Dec 30",
-      "Dec 31"
+      "Dec 31",
+      "Jan 01"
     ]
   },
   "fuels": {
     "diesel": {
       "name": "Diesel",
       "current_pump_price": 84.01,
-      "est_weekly_impact": -3.66,
-      "projected_pump_price": 80.35,
+      "est_weekly_impact": -3.95,
+      "projected_pump_price": 80.06,
       "status": "ROLLBACK",
       "trend": [
         84.01,
         83.03,
-        82.12,
-        82.12
+        81.28,
+        84.09,
+        84.09
       ],
       "dates": [
         "Dec 28",
         "Dec 29",
         "Dec 30",
-        "Dec 31"
+        "Dec 31",
+        "Jan 01"
       ]
     },
     "gasoline": {
       "name": "Gasoline",
       "current_pump_price": 68.9,
-      "est_weekly_impact": -0.7,
-      "projected_pump_price": 68.2,
+      "est_weekly_impact": -0.68,
+      "projected_pump_price": 68.22,
       "status": "ROLLBACK",
       "trend": [
         68.9,
         68.81,
-        67.41,
-        67.41
+        67.93,
+        69.05,
+        69.05
       ],
       "dates": [
         "Dec 28",
         "Dec 29",
         "Dec 30",
-        "Dec 31"
+        "Dec 31",
+        "Jan 01"
       ]
     },
     "kerosene": {
       "name": "Kerosene",
       "current_pump_price": 112.7,
-      "est_weekly_impact": -3.37,
-      "projected_pump_price": 109.33,
+      "est_weekly_impact": -3.63,
+      "projected_pump_price": 109.07,
       "status": "ROLLBACK",
       "trend": [
         112.7,
         111.8,
-        110.96,
-        110.96
+        110.19,
+        112.77,
+        112.77
       ],
       "dates": [
         "Dec 28",
         "Dec 29",
         "Dec 30",
-        "Dec 31"
+        "Dec 31",
+        "Jan 01"
       ]
     }
   }
