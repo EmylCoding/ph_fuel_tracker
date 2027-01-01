@@ -1,85 +1,93 @@
 {
-  "updated_at": "January 01, 2027 03:46 AM PHT",
+  "updated_at": "January 02, 2027 03:45 AM PHT",
   "source": "GasWatch PH and Brent Crude market proxies",
   "forex": {
-    "current": 64.18,
+    "current": 64.25,
     "rates": [
       63.94,
       64.31,
       64.15,
-      64.18,
-      64.18
+      64.22,
+      64.25,
+      64.25
     ],
     "trend_dates": [
       "Dec 28",
       "Dec 29",
       "Dec 30",
       "Dec 31",
-      "Jan 01"
+      "Jan 01",
+      "Jan 02"
     ]
   },
   "fuels": {
     "diesel": {
       "name": "Diesel",
       "current_pump_price": 84.01,
-      "est_weekly_impact": -3.95,
-      "projected_pump_price": 80.06,
+      "est_weekly_impact": -3.89,
+      "projected_pump_price": 80.12,
       "status": "ROLLBACK",
       "trend": [
         84.01,
         83.03,
         81.28,
-        84.09,
-        84.09
+        83.84,
+        83.87,
+        83.87
       ],
       "dates": [
         "Dec 28",
         "Dec 29",
         "Dec 30",
         "Dec 31",
-        "Jan 01"
+        "Jan 01",
+        "Jan 02"
       ]
     },
     "gasoline": {
       "name": "Gasoline",
       "current_pump_price": 68.9,
-      "est_weekly_impact": -0.68,
-      "projected_pump_price": 68.22,
+      "est_weekly_impact": -0.63,
+      "projected_pump_price": 68.27,
       "status": "ROLLBACK",
       "trend": [
         68.9,
         68.81,
         67.93,
-        69.05,
-        69.05
+        69.1,
+        69.11,
+        69.11
       ],
       "dates": [
         "Dec 28",
         "Dec 29",
         "Dec 30",
         "Dec 31",
-        "Jan 01"
+        "Jan 01",
+        "Jan 02"
       ]
     },
     "kerosene": {
       "name": "Kerosene",
       "current_pump_price": 112.7,
-      "est_weekly_impact": -3.63,
-      "projected_pump_price": 109.07,
+      "est_weekly_impact": -3.58,
+      "projected_pump_price": 109.12,
       "status": "ROLLBACK",
       "trend": [
         112.7,
         111.8,
         110.19,
-        112.77,
-        112.77
+        112.55,
+        112.57,
+        112.57
       ],
       "dates": [
         "Dec 28",
         "Dec 29",
         "Dec 30",
         "Dec 31",
-        "Jan 01"
+        "Jan 01",
+        "Jan 02"
       ]
     }
   }
